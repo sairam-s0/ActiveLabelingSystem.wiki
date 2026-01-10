@@ -2,6 +2,8 @@
 <body>
 <!--StartFragment--><html><head></head><body><h1>LabelOps Wiki</h1>
 <p>Welcome to <strong>LabelOps</strong> - an AI-assisted data labeling system that uses active learning to reduce manual annotation effort by <strong>60-80%</strong>.</p>
+<h1>🚧 Project Under Development</h1>
+<p>We welcome contributions, feedback, and suggestions.</p>
 <h2>🚀 Quick Navigation</h2>
 <h3>📖 Getting Started</h3>
 <ul>
