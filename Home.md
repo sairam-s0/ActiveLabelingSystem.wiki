@@ -5,25 +5,25 @@
 <h2>🚀 Quick Navigation</h2>
 <h3>📖 Getting Started</h3>
 <ul>
-<li><strong><a href="https://claude.ai/chat/Overview">Overview</a></strong> - What is LabelOps and why use it?</li>
-<li><strong><a href="https://claude.ai/chat/Getting-Started">Getting Started</a></strong> - Installation and first steps</li>
-<li><strong><a href="https://claude.ai/chat/Quick-Start-Tutorial">Quick Start Tutorial</a></strong> - 10-minute hands-on demo</li>
+<li><strong><a href=".Overview">Overview</a></strong> - What is LabelOps and why use it?</li>
+<li><strong><a href=".Getting-Started">Getting Started</a></strong> - Installation and first steps</li>
+<li><strong><a href=".Quick-Start-Tutorial">Quick Start Tutorial</a></strong> - 10-minute hands-on demo</li>
 </ul>
 <h3>💡 Understanding LabelOps</h3>
 <ul>
-<li><strong><a href="https://claude.ai/chat/Core-Concepts">Core Concepts</a></strong> - How active learning works and why it's effective</li>
+<li><strong><a href=".Core-Concepts">Core Concepts</a></strong> - How active learning works and why it's effective</li>
 </ul>
 <h3>📋 Using LabelOps</h3>
 <ul>
-<li><strong><a href="https://claude.ai/chat/Labeling-Workflow">Labeling Workflow</a></strong> - Complete guide to labeling your data</li>
+<li><strong><a href=".Labeling-Workflow">Labeling Workflow</a></strong> - Complete guide to labeling your data</li>
 </ul>
 <h3>🏗️ Technical</h3>
 <ul>
-<li><strong><a href="https://claude.ai/chat/System-Architecture">System Architecture</a></strong> - High-level design and components</li>
+<li><strong><a href=".System-Architecture">System Architecture</a></strong> - High-level design and components</li>
 </ul>
 <h3>🆘 Support</h3>
 <ul>
-<li><strong><a href="https://claude.ai/chat/Troubleshooting-and-FAQ">Troubleshooting &amp; FAQ</a></strong> - Common issues and questions</li>
+<li><strong><a href=".Troubleshooting-and-FAQ">Troubleshooting &amp; FAQ</a></strong> - Common issues and questions</li>
 </ul>
 <hr>
 <h2>What is LabelOps?</h2>
@@ -58,10 +58,10 @@ Feature | Benefit
 <h2>🎯 Quick Start</h2>
 <p>Want to try LabelOps right now? Follow these steps:</p>
 <ol>
-<li><strong><a href="https://claude.ai/chat/Getting-Started">Install LabelOps</a></strong> - Get up and running in 5 minutes</li>
-<li><strong><a href="https://claude.ai/chat/Quick-Start-Tutorial">Run the Quick Tutorial</a></strong> - 10-minute hands-on demo</li>
-<li><strong><a href="https://claude.ai/chat/Labeling-Workflow">Understand the Workflow</a></strong> - Learn the labeling process</li>
-<li><strong><a href="https://claude.ai/chat/Core-Concepts">Read Core Concepts</a></strong> - Understand why it works</li>
+<li><strong><a href=".Getting-Started">Install LabelOps</a></strong> - Get up and running in 5 minutes</li>
+<li><strong><a href=".Quick-Start-Tutorial">Run the Quick Tutorial</a></strong> - 10-minute hands-on demo</li>
+<li><strong><a href=".Labeling-Workflow">Understand the Workflow</a></strong> - Learn the labeling process</li>
+<li><strong><a href=".Core-Concepts">Read Core Concepts</a></strong> - Understand why it works</li>
 </ol>
 <hr>
 <h2>🛠️ Technology Stack</h2>
@@ -90,28 +90,28 @@ Feature | Benefit
 <hr>
 <h2>🆘 Need Help?</h2>
 <ul>
-<li><strong>Having issues?</strong> → Check <a href="https://claude.ai/chat/Troubleshooting-and-FAQ">Troubleshooting &amp; FAQ</a></li>
-<li><strong>Want examples?</strong> → See <a href="https://claude.ai/chat/Quick-Start-Tutorial">Quick Start Tutorial</a></li>
-<li><strong>Technical details?</strong> → Read <a href="https://claude.ai/chat/System-Architecture">System Architecture</a></li>
+<li><strong>Having issues?</strong> → Check <a href=".Troubleshooting-and-FAQ">Troubleshooting &amp; FAQ</a></li>
+<li><strong>Want examples?</strong> → See <a href=".Quick-Start-Tutorial">Quick Start Tutorial</a></li>
+<li><strong>Technical details?</strong> → Read <a href=".System-Architecture">System Architecture</a></li>
 <li><strong>Report bugs</strong> → <a href="https://github.com/sairam-s0/LabelOps/issues">GitHub Issues</a></li>
 </ul>
 <hr>
 <h2>📚 Complete Documentation Index</h2>
 <h3>Essentials</h3>
 <ol>
-<li><a href="https://claude.ai/chat/Overview">Overview</a> - Introduction and capabilities</li>
-<li><a href="https://claude.ai/chat/Getting-Started">Getting Started</a> - Installation guide</li>
-<li><a href="https://claude.ai/chat/Quick-Start-Tutorial">Quick Start Tutorial</a> - Hands-on walkthrough</li>
+<li><a href=".Overview">Overview</a> - Introduction and capabilities</li>
+<li><a href=".Getting-Started">Getting Started</a> - Installation guide</li>
+<li><a href=".Quick-Start-Tutorial">Quick Start Tutorial</a> - Hands-on walkthrough</li>
 </ol>
 <h3>Concepts</h3>
 <ol start="4">
-<li><a href="https://claude.ai/chat/Core-Concepts">Core Concepts</a> - Active learning explained</li>
-<li><a href="https://claude.ai/chat/Labeling-Workflow">Labeling Workflow</a> - How to label data</li>
+<li><a href=".Core-Concepts">Core Concepts</a> - Active learning explained</li>
+<li><a href=".Labeling-Workflow">Labeling Workflow</a> - How to label data</li>
 </ol>
 <h3>Technical</h3>
 <ol start="6">
-<li><a href="https://claude.ai/chat/System-Architecture">System Architecture</a> - Design and components</li>
-<li><a href="https://claude.ai/chat/Troubleshooting-and-FAQ">Troubleshooting &amp; FAQ</a> - Common issues</li>
+<li><a href=".System-Architecture">System Architecture</a> - Design and components</li>
+<li><a href=".Troubleshooting-and-FAQ">Troubleshooting &amp; FAQ</a> - Common issues</li>
 </ol>
 <hr>
 <h2>🔗 Links</h2>
@@ -130,21 +130,21 @@ Welcome to **LabelOps** - an AI-assisted data labeling system that uses active l
 ## 🚀 Quick Navigation
 
 ### 📖 Getting Started
-- **[[Overview](https://claude.ai/chat/Overview)](Overview)** - What is LabelOps and why use it?
-- **[[Getting Started](https://claude.ai/chat/Getting-Started)](Getting-Started)** - Installation and first steps
-- **[[Quick Start Tutorial](https://claude.ai/chat/Quick-Start-Tutorial)](Quick-Start-Tutorial)** - 10-minute hands-on demo
+- **[[Overview](.Overview)](Overview)** - What is LabelOps and why use it?
+- **[[Getting Started](.Getting-Started)](Getting-Started)** - Installation and first steps
+- **[[Quick Start Tutorial](.Quick-Start-Tutorial)](Quick-Start-Tutorial)** - 10-minute hands-on demo
 
 ### 💡 Understanding LabelOps
-- **[[Core Concepts](https://claude.ai/chat/Core-Concepts)](Core-Concepts)** - How active learning works and why it's effective
+- **[[Core Concepts](.Core-Concepts)](Core-Concepts)** - How active learning works and why it's effective
 
 ### 📋 Using LabelOps
-- **[[Labeling Workflow](https://claude.ai/chat/Labeling-Workflow)](Labeling-Workflow)** - Complete guide to labeling your data
+- **[[Labeling Workflow](.Labeling-Workflow)](Labeling-Workflow)** - Complete guide to labeling your data
 
 ### 🏗️ Technical
-- **[[System Architecture](https://claude.ai/chat/System-Architecture)](System-Architecture)** - High-level design and components
+- **[[System Architecture](.System-Architecture)](System-Architecture)** - High-level design and components
 
 ### 🆘 Support
-- **[[Troubleshooting & FAQ](https://claude.ai/chat/Troubleshooting-and-FAQ)](Troubleshooting-and-FAQ)** - Common issues and questions
+- **[[Troubleshooting & FAQ](.Troubleshooting-and-FAQ)](Troubleshooting-and-FAQ)** - Common issues and questions
 
 ---
 
@@ -184,10 +184,10 @@ LabelOps is a **local-first, AI-assisted data labeling system** that implements 
 
 Want to try LabelOps right now? Follow these steps:
 
-1. **[[Install LabelOps](https://claude.ai/chat/Getting-Started)](Getting-Started)** - Get up and running in 5 minutes
-2. **[[Run the Quick Tutorial](https://claude.ai/chat/Quick-Start-Tutorial)](Quick-Start-Tutorial)** - 10-minute hands-on demo
-3. **[[Understand the Workflow](https://claude.ai/chat/Labeling-Workflow)](Labeling-Workflow)** - Learn the labeling process
-4. **[[Read Core Concepts](https://claude.ai/chat/Core-Concepts)](Core-Concepts)** - Understand why it works
+1. **[[Install LabelOps](.Getting-Started)](Getting-Started)** - Get up and running in 5 minutes
+2. **[[Run the Quick Tutorial](.Quick-Start-Tutorial)](Quick-Start-Tutorial)** - 10-minute hands-on demo
+3. **[[Understand the Workflow](.Labeling-Workflow)](Labeling-Workflow)** - Learn the labeling process
+4. **[[Read Core Concepts](.Core-Concepts)](Core-Concepts)** - Understand why it works
 
 ---
 
@@ -217,9 +217,9 @@ LabelOps is built on proven, production-ready technologies:
 
 ## 🆘 Need Help?
 
-- **Having issues?** → Check [[Troubleshooting & FAQ](https://claude.ai/chat/Troubleshooting-and-FAQ)](Troubleshooting-and-FAQ)
-- **Want examples?** → See [[Quick Start Tutorial](https://claude.ai/chat/Quick-Start-Tutorial)](Quick-Start-Tutorial)
-- **Technical details?** → Read [[System Architecture](https://claude.ai/chat/System-Architecture)](System-Architecture)
+- **Having issues?** → Check [[Troubleshooting & FAQ](.Troubleshooting-and-FAQ)](Troubleshooting-and-FAQ)
+- **Want examples?** → See [[Quick Start Tutorial](.Quick-Start-Tutorial)](Quick-Start-Tutorial)
+- **Technical details?** → Read [[System Architecture](.System-Architecture)](System-Architecture)
 - **Report bugs** → [[GitHub Issues](https://github.com/sairam-s0/LabelOps/issues)](https://github.com/sairam-s0/LabelOps/issues)
 
 ---
@@ -227,17 +227,17 @@ LabelOps is built on proven, production-ready technologies:
 ## 📚 Complete Documentation Index
 
 ### Essentials
-1. [[Overview](https://claude.ai/chat/Overview)](Overview) - Introduction and capabilities
-2. [[Getting Started](https://claude.ai/chat/Getting-Started)](Getting-Started) - Installation guide
-3. [[Quick Start Tutorial](https://claude.ai/chat/Quick-Start-Tutorial)](Quick-Start-Tutorial) - Hands-on walkthrough
+1. [[Overview](.Overview)](Overview) - Introduction and capabilities
+2. [[Getting Started](.Getting-Started)](Getting-Started) - Installation guide
+3. [[Quick Start Tutorial](.Quick-Start-Tutorial)](Quick-Start-Tutorial) - Hands-on walkthrough
 
 ### Concepts
-4. [[Core Concepts](https://claude.ai/chat/Core-Concepts)](Core-Concepts) - Active learning explained
-5. [[Labeling Workflow](https://claude.ai/chat/Labeling-Workflow)](Labeling-Workflow) - How to label data
+4. [[Core Concepts](.Core-Concepts)](Core-Concepts) - Active learning explained
+5. [[Labeling Workflow](.Labeling-Workflow)](Labeling-Workflow) - How to label data
 
 ### Technical
-6. [[System Architecture](https://claude.ai/chat/System-Architecture)](System-Architecture) - Design and components
-7. [[Troubleshooting & FAQ](https://claude.ai/chat/Troubleshooting-and-FAQ)](Troubleshooting-and-FAQ) - Common issues
+6. [[System Architecture](.System-Architecture)](System-Architecture) - Design and components
+7. [[Troubleshooting & FAQ](.Troubleshooting-and-FAQ)](Troubleshooting-and-FAQ) - Common issues
 
 ---
 
