@@ -1,6 +1,6 @@
 # Labeling Workflow
 
-This page explains the complete labeling workflow in **LabelOps**, from loading images to training improved models and exporting final labels.
+This page explains the complete labeling workflow in **ActiveLabelingSystem**, from loading images to training improved models and exporting final labels.
 
 The workflow is designed to minimize manual effort by focusing human attention only where the model is uncertain.
 
@@ -298,14 +298,14 @@ After completion:
 | Many manual reviews     | Expected early; improves over time |
 
 For additional help, see
-[[Troubleshooting & FAQ]](https://github.com/sairam-s0/LabelOps/wiki/Troubleshooting-&-FAQ)
+[[Troubleshooting & FAQ]](https://github.com/sairam-s0/ActiveLabelingSystem/wiki/Troubleshooting-&-FAQ)
 
 ---
 
 ## Next Steps
 
-* [[Core Concepts]](https://github.com/sairam-s0/LabelOps/wiki/Core-Concepts)
-* [[Quick Start Tutorial]](https://github.com/sairam-s0/LabelOps/wiki/Quick-Start-Tutorial)
+* [[Core Concepts]](https://github.com/sairam-s0/ActiveLabelingSystem/wiki/Core-Concepts)
+* [[Quick Start Tutorial]](https://github.com/sairam-s0/ActiveLabelingSystem/wiki/Quick-Start-Tutorial)
 
 
 ---
