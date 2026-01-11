@@ -1,7 +1,7 @@
 
 # Core Concepts
 
-This page explains the core ideas behind **LabelOps** and why active learning can reduce manual labeling effort by a large margin without sacrificing model quality.
+This page explains the core ideas behind **ActiveLabelingSystem** and why active learning can reduce manual labeling effort by a large margin without sacrificing model quality.
 
 ---
 
@@ -67,7 +67,7 @@ Labeling Image A adds little value; labeling Image B matters.
 
 Active learning prioritizes data points that maximize information gain.
 
-### How LabelOps Applies This
+### How ActiveLabelingSystem Applies This
 
 ```
 
@@ -223,7 +223,7 @@ Loses dog/cat performance
 
 ---
 
-### LabelOps Countermeasures
+### ActiveLabelingSystem Countermeasures
 
 #### 1. Replay Buffer
 
