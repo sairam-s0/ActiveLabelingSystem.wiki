@@ -298,7 +298,7 @@ After completion:
 | Many manual reviews     | Expected early; improves over time |
 
 For additional help, see
-[[Troubleshooting & FAQ](https://chatgpt.com/c/Troubleshooting-and-FAQ)](Troubleshooting-and-FAQ)
+[[Troubleshooting & FAQ]](https://github.com/sairam-s0/LabelOps/wiki/Troubleshooting-&-FAQ)
 
 ---
 
