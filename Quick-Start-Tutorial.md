@@ -1,7 +1,7 @@
 <html>
 <body>
 <!--StartFragment--><html><head></head><body><h1>Quick Start Tutorial</h1>
-<p>This 10-minute tutorial will walk you through a complete labeling session with LabelOps, from loading images to seeing your first model improvement.</p>
+<p>This 10-minute tutorial will walk you through a complete labeling session with ActiveLabelingSystem, from loading images to seeing your first model improvement.</p>
 <h2>What You'll Learn</h2>
 <ul>
 <li>✅ How to load and review images</li>
@@ -11,7 +11,7 @@
 <li>✅ Seeing model improvement in action</li>
 </ul>
 <p><strong>Time Required</strong>: 10-15 minutes<br>
-<strong>Prerequisites</strong>: <a href="https://github.com/sairam-s0/LabelOps/wiki/Getting-Started">Installation complete</a></p>
+<strong>Prerequisites</strong>: <a href="https://github.com/sairam-s0/ActiveLabelingSystem/wiki/Getting-Started">Installation complete</a></p>
 <hr>
 <h2>Step 1: Prepare Sample Data (2 minutes)</h2>
 <h3>Download Sample Images</h3>
@@ -37,7 +37,7 @@ mkdir -p data/tutorial_images
 <li>Images should contain objects you want to detect</li>
 </ul>
 <h3>Expected Directory Structure</h3>
-<pre><code>LabelOps/
+<pre><code>ActiveLabelingSystem/
 └── data/
     └── tutorial_images/
         ├── image_001.jpg
@@ -46,9 +46,9 @@ mkdir -p data/tutorial_images
         └── image_100.jpg
 </code></pre>
 <hr>
-<h2>Step 2: Launch LabelOps (1 minute)</h2>
-<pre><code class="language-bash"># Make sure you're in the LabelOps directory
-cd LabelOps
+<h2>Step 2: Launch ActiveLabelingSystem (1 minute)</h2>
+<pre><code class="language-bash"># Make sure you're in the ActiveLabelingSystem directory
+cd ActiveLabelingSystem
 
 # Activate virtual environment
 source venv/bin/activate  # Linux/macOS
@@ -57,9 +57,9 @@ source venv/bin/activate  # Linux/macOS
 # Launch the application
 python main.py
 </code></pre>
-<p>You should see the LabelOps GUI window open with:</p>
+<p>You should see the ActiveLabelingSystem GUI window open with:</p>
 <ul>
-<li>Title: "LabelOps v2.3"</li>
+<li>Title: "ActiveLabelingSystem v2.3"</li>
 <li>"Load Images" button</li>
 <li>Empty canvas area</li>
 </ul>
@@ -172,7 +172,7 @@ Status: Requires manual review
 <hr>
 <h2>Step 6: Trigger Training (1 minute)</h2>
 <h3>The 30-Sample Threshold</h3>
-<p>LabelOps automatically trains a new model after <strong>30 manually labeled samples</strong>.</p>
+<p>ActiveLabelingSystem automatically trains a new model after <strong>30 manually labeled samples</strong>.</p>
 <p><strong>Watch the bottom status bar:</strong></p>
 <pre><code>Training Queue: 28/30 samples
 </code></pre>
@@ -312,12 +312,12 @@ versions/
 </ul>
 <hr>
 <h2>Next Steps</h2>
-<p>🎉 <strong>Congratulations!</strong> You've completed your first labeling session with LabelOps!</p>
+<p>🎉 <strong>Congratulations!</strong> You've completed your first labeling session with ActiveLabelingSystem!</p>
 <h3>Continue Learning:</h3>
 <ol>
 <li><strong><a href="https://claude.ai/chat/Core-Concepts">Core Concepts</a></strong> - Understand the theory behind active learning</li>
 <li><strong><a href="https://claude.ai/chat/Labeling-Workflow">Labeling Workflow</a></strong> - Advanced labeling techniques</li>
-<li><strong><a href="https://claude.ai/chat/System-Architecture">System Architecture</a></strong> - How LabelOps works internally</li>
+<li><strong><a href="https://claude.ai/chat/System-Architecture">System Architecture</a></strong> - How ActiveLabelingSystem works internally</li>
 </ol>
 <h3>Continue Labeling:</h3>
 <ul>
@@ -346,11 +346,11 @@ Model not improving | Check label quality and variety
 
 <p>For more help, see <a href="https://claude.ai/chat/Troubleshooting-and-FAQ">Troubleshooting &amp; FAQ</a>.</p>
 <hr>
-<p><em>Tutorial complete! You're now ready to use LabelOps on real projects!</em> 🚀</p></body></html><!--EndFragment-->
+<p><em>Tutorial complete! You're now ready to use ActiveLabelingSystem on real projects!</em> 🚀</p></body></html><!--EndFragment-->
 </body>
 </html># Quick Start Tutorial
 
-This 10-minute tutorial will walk you through a complete labeling session with LabelOps, from loading images to seeing your first model improvement.
+This 10-minute tutorial will walk you through a complete labeling session with ActiveLabelingSystem, from loading images to seeing your first model improvement.
 
 ## What You'll Learn
 
@@ -361,7 +361,7 @@ This 10-minute tutorial will walk you through a complete labeling session with L
 - ✅ Seeing model improvement in action
 
 **Time Required**: 10-15 minutes  
-**Prerequisites**: [[Installation complete](https://github.com/sairam-s0/LabelOps/wiki/Getting-Started)](https://github.com/sairam-s0/LabelOps/wiki/Getting-Started)
+**Prerequisites**: [[Installation complete](https://github.com/sairam-s0/ActiveLabelingSystem/wiki/Getting-Started)](https://github.com/sairam-s0/ActiveLabelingSystem/wiki/Getting-Started)
 
 ---
 
@@ -397,7 +397,7 @@ mkdir -p data/tutorial_images
 ### Expected Directory Structure
 
 ```
-LabelOps/
+ActiveLabelingSystem/
 └── data/
     └── tutorial_images/
         ├── image_001.jpg
@@ -408,11 +408,11 @@ LabelOps/
 
 ---
 
-## Step 2: Launch LabelOps (1 minute)
+## Step 2: Launch ActiveLabelingSystem (1 minute)
 
 ```bash
-# Make sure you're in the LabelOps directory
-cd LabelOps
+# Make sure you're in the ActiveLabelingSystem directory
+cd ActiveLabelingSystem
 
 # Activate virtual environment
 source venv/bin/activate  # Linux/macOS
@@ -422,8 +422,8 @@ source venv/bin/activate  # Linux/macOS
 python main.py
 ```
 
-You should see the LabelOps GUI window open with:
-- Title: "LabelOps v2.3"
+You should see the ActiveLabelingSystem GUI window open with:
+- Title: "ActiveLabelingSystem v2.3"
 - "Load Images" button
 - Empty canvas area
 
@@ -561,7 +561,7 @@ If the model detected something that doesn't exist:
 
 ### The 30-Sample Threshold
 
-LabelOps automatically trains a new model after **30 manually labeled samples**.
+ActiveLabelingSystem automatically trains a new model after **30 manually labeled samples**.
 
 **Watch the bottom status bar:**
 ```
@@ -738,12 +738,12 @@ ENTROPY_THRESHOLD = 0.6  # Lower = more manual, Higher = more auto
 
 ## Next Steps
 
-🎉 **Congratulations!** You've completed your first labeling session with LabelOps!
+🎉 **Congratulations!** You've completed your first labeling session with ActiveLabelingSystem!
 
 ### Continue Learning:
 1. **[[Core Concepts](https://claude.ai/chat/Core-Concepts)](Core-Concepts)** - Understand the theory behind active learning
 2. **[[Labeling Workflow](https://claude.ai/chat/Labeling-Workflow)](Labeling-Workflow)** - Advanced labeling techniques
-3. **[[System Architecture](https://claude.ai/chat/System-Architecture)](System-Architecture)** - How LabelOps works internally
+3. **[[System Architecture](https://claude.ai/chat/System-Architecture)](System-Architecture)** - How ActiveLabelingSystem works internally
 
 ### Continue Labeling:
 - Keep going through your dataset
@@ -768,8 +768,8 @@ ENTROPY_THRESHOLD = 0.6  # Lower = more manual, Higher = more auto
 | Training takes too long | Normal on CPU (20-30 min), use GPU if available |
 | Model not improving | Check label quality and variety |
 
-For more help, see [[Troubleshooting & FAQ]](https://github.com/sairam-s0/LabelOps/wiki/Troubleshooting-&-FAQ).
+For more help, see [[Troubleshooting & FAQ]](https://github.com/sairam-s0/ActiveLabelingSystem/wiki/Troubleshooting-&-FAQ).
 
 ---
 
-*Tutorial complete! You're now ready to use LabelOps on real projects!* 🚀
+*Tutorial complete! You're now ready to use ActiveLabelingSystem on real projects!* 🚀
