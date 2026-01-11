@@ -124,4 +124,4 @@ LabelOps is built on proven, production-ready technologies:
 
 ---
 
-*Last updated: January 2026 | Version: v2.3*.
+*Last updated: January 2026 *.
