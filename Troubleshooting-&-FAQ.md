@@ -953,7 +953,7 @@ Shadow trains → Validates → If better → Promoted to Active
 ### ❓ How long should labeling take?
 
 **Per image:**
-- Auto-accepted: 5-10 seconds (just verify)
+- Auto-accepted: 2-5 seconds (just verify)
 - Manual review: 30-60 seconds
 - Complex scenes: 1-3 minutes
 
@@ -963,9 +963,9 @@ Traditional (1,000 images, all manual):
   1,000 × 60 sec = 16.7 hours
 
 Active Learning (1,000 images, 30% manual):
-  300 × 60 sec + 700 × 10 sec = 7 hours
+  300 × 60 sec + 700 × 5 sec = 6 hours
 
-Savings: ~60% time
+Savings: ~65% time
 ```
 
 ---
