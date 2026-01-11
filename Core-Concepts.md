@@ -377,6 +377,5 @@ This continuous loop is what enables compounding efficiency.
 ---
 
 *Understanding these concepts helps you decide when to trust the model and when human input matters most.*
-```
 
 ---
