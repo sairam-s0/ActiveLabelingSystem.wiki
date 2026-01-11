@@ -1,6 +1,6 @@
 # Getting Started
 
-This guide will help you install and configure LabelOps on your system in under 10 minutes.
+This guide will help you install and configure ActiveLabelingSystem on your system in under 10 minutes.
 
 ## Prerequisites
 
@@ -44,8 +44,8 @@ If you don't have Python installed or need a different version:
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/sairam-s0/LabelOps.git
-cd LabelOps
+git clone https://github.com/sairam-s0/ActiveLabelingSystem.git
+cd ActiveLabelingSystem
 
 # 2. Create a virtual environment
 python -m venv venv
@@ -111,7 +111,7 @@ For other CUDA versions, see [[PyTorch installation guide](https://pytorch.org/g
 
 ## Verify Installation (Automated Testing)
 
-Before using LabelOps, we **highly recommend** running the automated test suite to verify everything is working correctly.
+Before using ActiveLabelingSystem, we **highly recommend** running the automated test suite to verify everything is working correctly.
 
 ### Run Automated Tests
 
@@ -262,9 +262,9 @@ Once tests pass, launch the application:
 python main.py
 ```
 
-You should see the LabelOps GUI window open with:
+You should see the ActiveLabelingSystem GUI window open with:
 
-✅ Window title: "LabelOps v2.3"  
+✅ Window title: "ActiveLabelingSystem v2.3"  
 ✅ "Load Images" button visible  
 ✅ No error messages in terminal  
 ✅ YOLO model already downloaded (from tests)  
@@ -276,7 +276,7 @@ You should see the LabelOps GUI window open with:
 After installation, your directory should look like this:
 
 ```
-LabelOps/
+ActiveLabelingSystem/
 ├── main.py                  # Application entry point
 ├── requirements.txt         # Python dependencies
 ├── README.md               # Project documentation
@@ -386,7 +386,7 @@ pip install --upgrade ray
 
 Give these simple instructions to anyone testing your installation:
 
-1. **Download and extract** the LabelOps project folder
+1. **Download and extract** the ActiveLabelingSystem project folder
 2. **Open terminal/command prompt** in that folder
 3. **Run the test script:**
    - **Windows**: Double-click `run_tests.bat`
@@ -447,11 +447,11 @@ python main.py  # Should open window
 
 ## Next Steps
 
-Now that LabelOps is installed:
+Now that ActiveLabelingSystem is installed:
 
-1. **[Run the Quick Start Tutorial](https://github.com/sairam-s0/LabelOps/wiki/Quick-Start-Tutorial)** - 10-minute hands-on demo
-2. **[Understand Core Concepts](https://github.com/sairam-s0/LabelOps/wiki/Core-Concepts)** - Learn how active learning works
-3. **[Read the Labeling Workflow](https://github.com/sairam-s0/LabelOps/wiki/Labeling-Workflow)** - Step-by-step usage guide
+1. **[Run the Quick Start Tutorial](https://github.com/sairam-s0/ActiveLabelingSystem/wiki/Quick-Start-Tutorial)** - 10-minute hands-on demo
+2. **[Understand Core Concepts](https://github.com/sairam-s0/ActiveLabelingSystem/wiki/Core-Concepts)** - Learn how active learning works
+3. **[Read the Labeling Workflow](https://github.com/sairam-s0/ActiveLabelingSystem/wiki/Labeling-Workflow)** - Step-by-step usage guide
 
 ---
 
@@ -477,12 +477,12 @@ TRAINING_QUEUE_THRESHOLD = 30  # Change to 20 for more frequent training
 
 ---
 
-## Updating LabelOps
+## Updating ActiveLabelingSystem
 
 To get the latest version:
 
 ```bash
-cd LabelOps
+cd ActiveLabelingSystem
 git pull origin main
 pip install -r requirements.txt --upgrade
 ```
@@ -491,7 +491,7 @@ pip install -r requirements.txt --upgrade
 
 ## Uninstalling
 
-To remove LabelOps:
+To remove ActiveLabelingSystem:
 
 ```bash
 # Deactivate virtual environment
@@ -499,17 +499,17 @@ deactivate
 
 # Remove the directory
 cd ..
-rm -rf LabelOps
+rm -rf ActiveLabelingSystem
 ```
 
 ---
 
 ## Getting Help
 
-- **Installation issues?** → Check [Troubleshooting & FAQ](https://github.com/sairam-s0/LabelOps/wiki/Troubleshooting-and-FAQ)
+- **Installation issues?** → Check [Troubleshooting & FAQ](https://github.com/sairam-s0/ActiveLabelingSystem/wiki/Troubleshooting-and-FAQ)
 - **Want to contribute?** → See Development Environment Setup
-- **Found a bug?** → [Report it on GitHub](https://github.com/sairam-s0/LabelOps/issues)
+- **Found a bug?** → [Report it on GitHub](https://github.com/sairam-s0/ActiveLabelingSystem/issues)
 
 ---
 
-*Ready to label? Proceed to the [Quick Start Tutorial](https://github.com/sairam-s0/LabelOps/wiki/Quick-Start-Tutorial)!*
+*Ready to label? Proceed to the [Quick Start Tutorial](https://github.com/sairam-s0/ActiveLabelingSystem/wiki/Quick-Start-Tutorial)!*
