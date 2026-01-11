@@ -107,12 +107,12 @@ LabelOps is built on proven, production-ready technologies:
 3. [Quick Start Tutorial](https://github.com/sairam-s0/LabelOps/wiki/Quick-Start-Tutorial) - Hands-on walkthrough
 
 ### Concepts
-4. [Core Concepts](https://github.com/sairam-s0/LabelOps/wiki/Core-Concepts) - Active learning explained
-5. [Labeling Workflow](https://github.com/sairam-s0/LabelOps/wiki/Labeling-Workflow) - How to label data
+
+4. [Labeling Workflow](https://github.com/sairam-s0/LabelOps/wiki/Labeling-Workflow) - How to label data
 
 ### Technical
-6. [System Architecture](https://github.com/sairam-s0/LabelOps/wiki/System-Architecture) - Design and components
-7. [Troubleshooting & FAQ](https://github.com/sairam-s0/LabelOps/wiki/Troubleshooting-and-FAQ) - Common issues
+5. [Core Concepts](https://github.com/sairam-s0/LabelOps/wiki/Core-Concepts) - Active learning explained
+6. [Troubleshooting & FAQ](https://github.com/sairam-s0/LabelOps/wiki/Troubleshooting-and-FAQ) - Common issues
 
 ---
 
