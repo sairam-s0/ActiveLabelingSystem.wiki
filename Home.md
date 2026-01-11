@@ -16,7 +16,7 @@ Welcome to **LabelOps** - an AI-assisted data labeling system that uses active l
 - **[Labeling Workflow](https://github.com/sairam-s0/LabelOps/wiki/Labeling-Workflow)** - Complete guide to labeling your data
 
 ### 🏗️ Technical
-- **[System Architecture](https://github.com/sairam-s0/LabelOps/wiki/System-Architecture)** - High-level design and components
+- **[Core Concepts](https://github.com/sairam-s0/LabelOps/wiki/Core Concepts)** - Design and components
 
 ### 🆘 Support
 - **[Troubleshooting & FAQ](https://github.com/sairam-s0/LabelOps/wiki/Troubleshooting-and-FAQ)** - Common issues and questions
