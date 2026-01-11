@@ -1,10 +1,10 @@
 # Overview
 
-LabelOps is a tool that helps you **label images faster** by avoiding unnecessary manual work.
+ActiveLabelingSystem is a tool that helps you **label images faster** by avoiding unnecessary manual work.
 
 Normally, labeling data means looking at **every single image** and drawing boxes or adding labels by hand. This takes a lot of time, even when the model is already confident about what it sees.
 
-LabelOps changes that approach.
+ActiveLabelingSystem changes that approach.
 
 Instead of asking you to label everything, it **shows you only the images that actually need human attention** and automatically handles the rest.
 
@@ -29,14 +29,14 @@ In traditional labeling tools:
 - Progress feels slow
 - Adding new data means starting over
 
-With LabelOps:
+With ActiveLabelingSystem:
 - You focus only on unclear images
 - Your effort directly improves the model
 - Each round of labeling makes the next round easier
 
 ---
 
-## What LabelOps Does for You
+## What ActiveLabelingSystem Does for You
 
 - 📉 **Reduces manual labeling** by focusing only on uncertain images  
 - 🧠 **Learns as you label**, improving automatically in the background  
@@ -59,9 +59,9 @@ After you label a few difficult images:
 
 ---
 
-## Who Should Use LabelOps?
+## Who Should Use ActiveLabelingSystem?
 
-LabelOps is useful if you:
+ActiveLabelingSystem is useful if you:
 - Work with image datasets
 - Train object detection models
 - Want to reduce repetitive labeling work
@@ -73,7 +73,7 @@ LabelOps is useful if you:
 
 - Start with a basic model  
 - Label only uncertain images  
-- Let LabelOps train automatically  
+- Let ActiveLabelingSystem train automatically  
 - Watch manual work decrease over time  
 
 To get started, go to **[Getting Started](Getting-Started)** or try the **[Quick Start Tutorial](Quick-Start-Tutorial)**.
