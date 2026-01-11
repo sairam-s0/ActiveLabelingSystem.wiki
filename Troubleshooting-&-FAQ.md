@@ -1,6 +1,6 @@
 # Troubleshooting & FAQ
 
-This page addresses common issues, questions, and solutions when using LabelOps.
+This page addresses common issues, questions, and solutions when using ActiveLabelingSystem.
 
 ---
 
@@ -121,7 +121,7 @@ python main.py
 nvidia-smi
 
 # Kill other GPU processes if possible
-# Then restart LabelOps
+# Then restart ActiveLabelingSystem
 ```
 
 **Option 3: Reduce image size**
@@ -187,7 +187,7 @@ OSError: [WinError 1314] A required privilege is not held
 **Option 1: Enable Developer Mode** (Windows 10+)
 1. Settings → Update & Security → For Developers
 2. Enable "Developer Mode"
-3. Restart LabelOps
+3. Restart ActiveLabelingSystem
 
 **Option 2: Run as Administrator**
 1. Right-click `main.py`
@@ -610,7 +610,7 @@ JSONDecodeError: Expecting ',' delimiter
 
 **Restore from backup:**
 ```bash
-# LabelOps auto-creates backups
+# ActiveLabelingSystem auto-creates backups
 cp labels.json.backup labels.json
 ```
 
@@ -627,7 +627,7 @@ python -m json.tool labels.json
 # Rename corrupted file
 mv labels.json labels.json.corrupted
 
-# LabelOps will create new one
+# ActiveLabelingSystem will create new one
 # Previous labels are lost!
 ```
 
@@ -734,7 +734,7 @@ with open('labels.json', 'w') as f:
 
 ---
 
-### ❓ How accurate is LabelOps?
+### ❓ How accurate is ActiveLabelingSystem?
 
 **Depends on:**
 1. **Base model quality**: YOLOv8 is state-of-the-art
@@ -754,14 +754,14 @@ with open('labels.json', 'w') as f:
 
 ---
 
-### ❓ Can I use LabelOps for segmentation?
+### ❓ Can I use ActiveLabelingSystem for segmentation?
 
 **Current version: No**
-- LabelOps only supports **bounding boxes** (object detection)
+- ActiveLabelingSystem only supports **bounding boxes** (object detection)
 - Does not support pixel-level masks (segmentation)
 
 **Workaround:**
-- Use LabelOps for initial bounding boxes
+- Use ActiveLabelingSystem for initial bounding boxes
 - Export boxes
 - Use other tool (LabelMe, CVAT) for refinement to masks
 
@@ -775,7 +775,7 @@ with open('labels.json', 'w') as f:
 
 **No! Absolutely not.**
 
-LabelOps is **100% local-first:**
+ActiveLabelingSystem is **100% local-first:**
 - ✅ All processing on your machine
 - ✅ No internet required (after install)
 - ✅ No telemetry or analytics
@@ -1040,7 +1040,7 @@ This generates `test_report.json` with detailed diagnostics.
 
 ### Testing on Another Computer
 
-**Instructions for testing LabelOps on a friend's/colleague's computer:**
+**Instructions for testing ActiveLabelingSystem on a friend's/colleague's computer:**
 
 1. Copy project folder to their computer
 2. Have them run: `./run_tests.sh` or `run_tests.bat`
@@ -1064,25 +1064,25 @@ This generates `test_report.json` with detailed diagnostics.
    ```
 
 2. **Search GitHub issues:**
-   - [[github.com/sairam-s0/LabelOps/issues](https://github.com/sairam-s0/LabelOps/issues)](https://github.com/sairam-s0/LabelOps/issues)
+   - [[github.com/sairam-s0/ActiveLabelingSystem/issues](https://github.com/sairam-s0/ActiveLabelingSystem/issues)](https://github.com/sairam-s0/ActiveLabelingSystem/issues)
 
 3. **Report a bug:**
    - Include: OS, Python version, error message, steps to reproduce
-   - [[Create new issue](https://github.com/sairam-s0/LabelOps/issues/new)](https://github.com/sairam-s0/LabelOps/issues/new)
+   - [[Create new issue](https://github.com/sairam-s0/ActiveLabelingSystem/issues/new)](https://github.com/sairam-s0/ActiveLabelingSystem/issues/new)
 
 4. **Community support:**
    - GitHub Discussions
-   - Stack Overflow (tag: `labelops`)
+   - Stack Overflow (tag: `ActiveLabelingSystem`)
 
 ---
 
 ## Related Documentation
 
-- **[[Getting Started](https://github.com/sairam-s0/LabelOps/wiki/Getting-Started)](https://github.com/sairam-s0/LabelOps/wiki/Getting-Started)** - Installation guide
-- **[[Quick Start Tutorial](https://github.com/sairam-s0/LabelOps/wiki/Quick-Start-Tutorial)](https://github.com/sairam-s0/LabelOps/wiki/Quick-Start-Tutorial)** - Hands-on walkthrough
-- **[[Core Concepts](https://github.com/sairam-s0/LabelOps/wiki/Core-Concepts)](https://github.com/sairam-s0/LabelOps/wiki/Core-Concepts)** - Understand the theory
-- **[[Labeling Workflow](https://github.com/sairam-s0/LabelOps/wiki/Labeling-Workflow)](https://github.com/sairam-s0/LabelOps/wiki/Labeling-Workflow)** - Detailed usage guide
-- **[[System Architecture](https://github.com/sairam-s0/LabelOps/wiki/System-Architecture)](https://github.com/sairam-s0/LabelOps/wiki/System-Architecture)** - How it works
+- **[[Getting Started](https://github.com/sairam-s0/ActiveLabelingSystem/wiki/Getting-Started)](https://github.com/sairam-s0/ActiveLabelingSystem/wiki/Getting-Started)** - Installation guide
+- **[[Quick Start Tutorial](https://github.com/sairam-s0/ActiveLabelingSystem/wiki/Quick-Start-Tutorial)](https://github.com/sairam-s0/ActiveLabelingSystem/wiki/Quick-Start-Tutorial)** - Hands-on walkthrough
+- **[[Core Concepts](https://github.com/sairam-s0/ActiveLabelingSystem/wiki/Core-Concepts)](https://github.com/sairam-s0/ActiveLabelingSystem/wiki/Core-Concepts)** - Understand the theory
+- **[[Labeling Workflow](https://github.com/sairam-s0/ActiveLabelingSystem/wiki/Labeling-Workflow)](https://github.com/sairam-s0/ActiveLabelingSystem/wiki/Labeling-Workflow)** - Detailed usage guide
+- **[[System Architecture](https://github.com/sairam-s0/ActiveLabelingSystem/wiki/System-Architecture)](https://github.com/sairam-s0/ActiveLabelingSystem/wiki/System-Architecture)** - How it works
 
 ---
 
