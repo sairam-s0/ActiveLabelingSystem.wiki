@@ -449,9 +449,9 @@ python main.py  # Should open window
 
 Now that LabelOps is installed:
 
-1. **[[Run the Quick Start Tutorial](https://github.com/sairam-s0/LabelOps/wiki/Quick-Start-Tutorial)](https://github.com/sairam-s0/LabelOps/wiki/Quick-Start-Tutorial)** - 10-minute hands-on demo
-2. **[[Understand Core Concepts](https://github.com/sairam-s0/LabelOps/wiki/Core-Concepts)](https://github.com/sairam-s0/LabelOps/wiki/Core-Concepts)** - Learn how active learning works
-3. **[[Read the Labeling Workflow](https://github.com/sairam-s0/LabelOps/wiki/Labeling-Workflow)](https://github.com/sairam-s0/LabelOps/wiki/Labeling-Workflow)** - Step-by-step usage guide
+1. **[Run the Quick Start Tutorial](https://github.com/sairam-s0/LabelOps/wiki/Quick-Start-Tutorial)** - 10-minute hands-on demo
+2. **[Understand Core Concepts](https://github.com/sairam-s0/LabelOps/wiki/Core-Concepts)** - Learn how active learning works
+3. **[Read the Labeling Workflow](https://github.com/sairam-s0/LabelOps/wiki/Labeling-Workflow)** - Step-by-step usage guide
 
 ---
 
@@ -506,10 +506,10 @@ rm -rf LabelOps
 
 ## Getting Help
 
-- **Installation issues?** → Check [[Troubleshooting & FAQ](https://github.com/sairam-s0/LabelOps/wiki/Troubleshooting-and-FAQ)](https://github.com/sairam-s0/LabelOps/wiki/Troubleshooting-and-FAQ)
+- **Installation issues?** → Check [Troubleshooting & FAQ](https://github.com/sairam-s0/LabelOps/wiki/Troubleshooting-and-FAQ)
 - **Want to contribute?** → See Development Environment Setup
-- **Found a bug?** → [[Report it on GitHub](https://github.com/sairam-s0/LabelOps/issues)](https://github.com/sairam-s0/LabelOps/issues)
+- **Found a bug?** → [Report it on GitHub](https://github.com/sairam-s0/LabelOps/issues)
 
 ---
 
-*Ready to label? Proceed to the [[Quick Start Tutorial](https://github.com/sairam-s0/LabelOps/wiki/Quick-Start-Tutorial)](https://github.com/sairam-s0/LabelOps/wiki/Quick-Start-Tutorial)!*
+*Ready to label? Proceed to the [Quick Start Tutorial](https://github.com/sairam-s0/LabelOps/wiki/Quick-Start-Tutorial)!*
